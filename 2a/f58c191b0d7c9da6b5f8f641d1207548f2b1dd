@@ -1,0 +1,23 @@
+material/Notifs.qml
+  s_212f9f3af99aee::t_2c9ac73f5b185f 10-16,22-57,85
+material/Sidebar.qml
+  s_212f9f3af99aee::t_0fbffb6d067d82 263-284
+README.md
+  s_212f9f3af99aee::t_b44cede308cabb 32-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "2af58c191b0d7c9da6b5f8f641d1207548f2b1dd",
+  "prompts": {},
+  "sessions": {
+    "s_212f9f3af99aee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "95fbcd80-67d7-4387-8df7-9411fe7de33e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ankit Chhetri <ankitchettri012@gmail.com>"
+    }
+  }
+}
