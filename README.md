@@ -29,7 +29,12 @@ A Material-style top bar and quick-settings panel for **Hyprland**, built with
 - Media controls (MPRIS).
 - Notification centre.
 - Lock, suspend, log out, reboot and power off buttons.
-- Notification popups.
+- Notification popups. By default ("Apps only" in the sidebar) only
+  notifications from installed applications are shown. System events sent by
+  scripts (volume and brightness OSDs, layout switches, screenshots, theme
+  changers) are dropped. A sender counts as an app when it has a desktop
+  entry; add names to `allowApps` / `blockApps` in `material/Notifs.qml` to
+  override.
 
 Passwords are passed to NetworkManager over stdin, never on a command line,
 so other processes can't read them from `/proc`.

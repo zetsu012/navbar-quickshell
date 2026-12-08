@@ -260,6 +260,28 @@ PanelWindow {
                     MText { id: countText; anchors.centerIn: parent; text: Notifs.count; font.pixelSize: 11 }
                 }
                 Item { Layout.fillWidth: true }
+                // apps only: hide system events (volume, brightness, screenshots, ...)
+                Rectangle {
+                    implicitWidth: filterRow.implicitWidth + 22
+                    implicitHeight: 32
+                    radius: 16
+                    color: Notifs.appsOnly ? Theme.primaryContainer
+                        : filterMa.containsMouse ? Theme.surfaceContainerHighest : Theme.surfaceContainerHigh
+                    RowLayout {
+                        id: filterRow
+                        anchors.centerIn: parent
+                        spacing: 4
+                        MIcon { text: Notifs.appsOnly ? "filter_alt" : "filter_alt_off"; size: 16 }
+                        MText { text: Notifs.appsOnly ? "Apps only" : "All"; font.pixelSize: 12 }
+                    }
+                    MouseArea {
+                        id: filterMa
+                        anchors.fill: parent
+                        hoverEnabled: true
+                        cursorShape: Qt.PointingHandCursor
+                        onClicked: Notifs.appsOnly = !Notifs.appsOnly
+                    }
+                }
                 Rectangle {
                     visible: Notifs.count > 0
                     implicitWidth: clearRow.implicitWidth + 22
