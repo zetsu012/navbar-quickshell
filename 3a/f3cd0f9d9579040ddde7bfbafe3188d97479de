@@ -1,0 +1,75 @@
+examples/hyprland.conf
+  s_212f9f3af99aee::t_074efdb0c07039 1-12
+examples/hyprland.lua
+  s_212f9f3af99aee::t_cd641c475bcf45 1-14
+examples/wallpaper-hook.sh
+  s_212f9f3af99aee::t_2730f35c98f825 1-10
+install.sh
+  s_212f9f3af99aee::t_4f83517a5b8638 1-340
+material/ActiveApps.qml
+  s_212f9f3af99aee::t_5ef5efbfb8deea 1-259
+material/Bar.qml
+  s_212f9f3af99aee::t_d1e6983bb916e8 1-184
+material/Globals.qml
+  s_212f9f3af99aee::t_742d2f020038b9 1-18
+material/IconBtn.qml
+  s_212f9f3af99aee::t_5f1ff6e3fc26f4 1-36
+material/Island.qml
+  s_212f9f3af99aee::t_a9b3c146e908c8 1-38
+material/MChips.qml
+  s_212f9f3af99aee::t_4fc9c8417b86eb 1-60
+material/MField.qml
+  s_212f9f3af99aee::t_d4057ee3981a25 1-95
+material/MIcon.qml
+  s_212f9f3af99aee::t_986939dd204781 1-14
+material/MSlider.qml
+  s_212f9f3af99aee::t_ca217441096fea 1-69
+material/MText.qml
+  s_212f9f3af99aee::t_686447e59b060f 1-9
+material/NotificationCard.qml
+  s_212f9f3af99aee::t_19d477bd2df084 1-166
+material/NotificationPopups.qml
+  s_212f9f3af99aee::t_0f2983187ec33b 1-37
+material/Notifs.qml
+  s_212f9f3af99aee::t_a9dc58cf412cbc 1-49
+material/PowerBtn.qml
+  s_212f9f3af99aee::t_35858c5c8f292f 1-30
+material/QuickTile.qml
+  s_212f9f3af99aee::t_2a0a5d2c4086dd 1-83
+material/Sidebar.qml
+  s_212f9f3af99aee::t_42670a3f206b96 1-341
+material/SysState.qml
+  s_212f9f3af99aee::t_b15e577485ad25 1-186
+material/Theme.qml
+  s_212f9f3af99aee::t_45704b7b817453 1-54
+material/Wifi.qml
+  s_212f9f3af99aee::t_3c22443d7b9f5d 1-162
+material/WifiPage.qml
+  s_212f9f3af99aee::t_7e74bd47577f0b 1-585
+material/Workspaces.qml
+  s_212f9f3af99aee::t_d58f0eec87409b 1-116
+material/palette.py
+  s_212f9f3af99aee::t_aee757424b294c 1-225
+material/shell.qml
+  s_212f9f3af99aee::t_16e770ffae7d0e 1-46
+material/wifi.py
+  s_212f9f3af99aee::t_509808bec66f70 1-321
+scripts/build-quickshell.sh
+  s_212f9f3af99aee::t_cc9887784b8bc1 1-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "3af3cd0f9d9579040ddde7bfbafe3188d97479de",
+  "prompts": {},
+  "sessions": {
+    "s_212f9f3af99aee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "95fbcd80-67d7-4387-8df7-9411fe7de33e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ankit Chhetri <ankitchettri012@gmail.com>"
+    }
+  }
+}
